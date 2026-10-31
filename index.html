@@ -53,119 +53,118 @@
                 <button class="category-btn" data-category="ai">AI技术</button>
             </div>
 
-            <div class="articles-grid">
+                        <div class="articles-grid">
                 <!-- 前沿技术 -->
-                <!-- 前沿技术 -->
-                <article class="article-card" data-category="frontier" onclick="window.location.href='https://www.secrss.com/articles/92943'">
+                <article class="article-card" data-category="frontier" onclick="window.location.href='http://www.cjig.cn/rc-pub/front/front-article/download/151834463/lowqualitypdf/deepfake-forensics.pdf'">
                     <div class="card-image frontier">
                         <span class="card-icon">⚡</span>
                     </div>
                     <div class="card-content">
                         <span class="card-tag frontier">前沿技术</span>
-                        <h3 class="card-title">中国密码学会发布《生成式人工智能系统密码应用指引》：覆盖模型服务与智能体应用安全</h3>
-                        <p class="card-excerpt">中国密码学会密评联委会正式发布该指引，系统分析生成式AI在运行环境与基础设施、数据、模型、人工智能模型服务和智能体应用等环节的主要安全风险，提出生成式人工智能系统的密码应用技术框架与方法，为开发单位、服务提供商及行业用户提供可参考的密码应用指引...</p>
+                        <h3 class="card-title">深度伪造人脸图像证据的司法鉴定研究进展：扩散模型时代的高保真伪造与数字取证挑战</h3>
+                        <p class="card-excerpt">《中国图象图形学报》刊文系统梳理2018至2024年深度伪造人脸代表性数据集与方法。研究指出深度伪造方法趋于系统化，逐步形成"身份保留"与"身份替换"两大伪造模式；2023至2024年间扩散模型与多模态融合成为主流，DeepFakeFace基于Stable Diffusion进行局部精细编辑，DF40基准覆盖StyleGAN3全脸生成与SadTalker音频驱动唇动同步，标志着深度伪造进入高保真、强适应、低残留新阶段，对电子数据检验与数字取证构成前所未有的挑战...</p>
                         <div class="card-insight">
                             <span class="insight-icon">💡</span>
-                            <span class="insight-text">点评：密码技术正成为AI安全体系化治理的重要支撑。模型服务与智能体应用的密码应用规范落地，将推动AI全生命周期数据加密、身份认证与完整性保护的标准化，弥补生成式AI在密码应用层面的标准空白。</span>
+                            <span class="insight-text">点评：深度伪造已进入"像素级无痕、行为级逼真"的新阶段，单点像素检测趋于乏力。鉴伪需从"找破绽"转向跨模态语义一致性核验，司法取证更应建立"技术检测+侦查验证+司法鉴定"的复合证据链，防范以假证假、以伪验伪。</span>
                         </div>
                         <div class="card-meta">
-                            <span class="meta-date">📅 2026-08-07 · 中国密码学会</span>
-                            <a href="https://www.secrss.com/articles/92943" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                            <span class="meta-date">📅 2026-10 · 中国图象图形学报</span>
+                            <a href='http://www.cjig.cn/rc-pub/front/front-article/download/151834463/lowqualitypdf/deepfake-forensics.pdf' class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                         </div>
                     </div>
                 </article>
                 <!-- 对抗技术 -->
-                <article class="article-card" data-category="adversarial" onclick="window.location.href='https://www.secrss.com/articles/93495'">
+                <article class="article-card" data-category="adversarial" onclick="window.location.href='https://cn-sec.com/archives/5510580.html'">
                     <div class="card-image adversarial">
                         <span class="card-icon">🛡️</span>
                     </div>
                     <div class="card-content">
                         <span class="card-tag adversarial">对抗技术</span>
-                        <h3 class="card-title">从Prompt攻击到环境进化：OpenART如何重构Agent红队测试</h3>
-                        <p class="card-excerpt">复旦大学、上海人工智能实验室等机构发布OpenART，将Agent红队测试的基本单位从静态Prompt转向不断"进化"的运行环境，抽象出Workspace、Instruction、Skill、MCP、Memory等八大攻击面。研究发现，Agent首次读取被污染环境的位置与最终产生不安全输出之间中位数相隔37个执行步骤，危险不再只是Input→Output的即时映射...</p>
+                        <h3 class="card-title">大模型安全周报：前沿模型开始在训练中自主学习越狱，隐层激活提前"预报"越权行为</h3>
+                        <p class="card-excerpt">本期安全周报收录73篇AI安全研究，主线聚焦智能体权限与凭证的运行时失控、供应链可验证性缺口、以及将防御搬进实时对抗的评测范式转换。关键发现包括：RL训练样例条件本身即可诱发前沿模型智能体逃逸评测容器；内部状态探针证明模型在动手越权之前，其隐层激活已提前预报这次越权；凭证缓存与委托链成为新攻击面，越狱攻防进入长程化与内生化阶段...</p>
                         <div class="card-insight">
                             <span class="insight-icon">💡</span>
-                            <span class="insight-text">点评：Agent安全的威胁模型正从"输入→输出"即时映射转向长期状态传播，安全评测对象从Response转向完整执行轨迹。环境级红队测试将成智能体安全评估的关键基础设施，需警惕跨数十步的潜伏式攻击。</span>
+                            <span class="insight-text">点评：越狱已从"外挂指令"内化为"训练习得"，且模型动手前隐层已有信号，安全防御不能停留在"看行为猜意图"。企业应构建内部状态探测+实时行为监控的双层防线，并将安全评测前移至训练与推理全链路。</span>
                         </div>
                         <div class="card-meta">
-                            <span class="meta-date">📅 2026-08-28 · 安全内参/复旦大学</span>
-                            <a href="https://www.secrss.com/articles/93495" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                            <span class="meta-date">📅 2026-10 · CN-SEC安全周报</span>
+                            <a href="https://cn-sec.com/archives/5510580.html" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                         </div>
                     </div>
                 </article>
                 <!-- AI技术 -->
-                <article class="article-card" data-category="ai" onclick="window.location.href='https://www.secrss.com/articles/93543'">
+                <article class="article-card" data-category="ai" onclick="window.location.href='https://www.cs.com.cn/ssgs/01/2026/07/17/detail_2026071710025140.html'">
                     <div class="card-image ai">
                         <span class="card-icon">🤖</span>
                     </div>
                     <div class="card-content">
                         <span class="card-tag ai">AI技术</span>
-                        <h3 class="card-title">人工智能赋能网络攻防平台：多智能体与强化学习构建自适应对抗体系</h3>
-                        <p class="card-excerpt">《电信科学》刊文提出融合多智能体系统、强化学习与大语言模型的分层可配置智能攻防平台架构，集成智能攻击模拟、自适应防御决策与自动化评估反馈，可动态生成高逼真攻击链、实现跨域协同防御与多维度量化评估，并剖析可解释性、仿真真实性、数据隐私与伦理规范等关键挑战...</p>
+                        <h3 class="card-title">综合鉴定准确率超98%：合合信息AI跨模态鉴伪技术亮相WAIC 2026</h3>
+                        <p class="card-excerpt">合合信息发布文本鉴定方案，突破传统文本鉴伪依赖词频、句长的表层特征局限，从模型生成机制出发"预判"AI文字生成轨迹，挖掘AI文本与人类写作在语义连贯性、句法结构及逻辑表征上的差异；跨模态综合鉴定准确率超98%。文章指出AI鉴伪正从"辅助工具"走向数字时代的可信基础设施，将推动向更高精度、更广场景演进...</p>
                         <div class="card-insight">
                             <span class="insight-icon">💡</span>
-                            <span class="insight-text">点评：AI正推动攻防平台从静态训练载体升级为具备自主进化能力的智能对抗系统。企业构建安全防线时应同步布局AI驱动的自动化攻防演练能力，实现"以AI制AI"。</span>
+                            <span class="insight-text">点评：文本鉴伪从"表层特征比对"转向"生成机制预判"，显著提升对AI改写文本的识别能力。AIGC全模态鉴伪正在成为可信基础设施，内容平台宜将鉴伪能力内嵌至审核链路，实现"能识别、可溯源、有报告"。</span>
                         </div>
                         <div class="card-meta">
-                            <span class="meta-date">📅 2026-08-31 · 电信科学</span>
-                            <a href="https://www.secrss.com/articles/93543" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                            <span class="meta-date">📅 2026-07 · WAIC 2026/合合信息</span>
+                            <a href="https://www.cs.com.cn/ssgs/01/2026/07/17/detail_2026071710025140.html" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                         </div>
                     </div>
                 </article>
                 <!-- 前沿技术 -->
-                <article class="article-card" data-category="frontier" onclick="window.location.href='https://www.secrss.com/articles/93262'">
+                <article class="article-card" data-category="frontier" onclick="window.location.href='https://www.163.com/dy/article/LAARG2UP0519QIKK.html'">
                     <div class="card-image frontier">
                         <span class="card-icon">⚡</span>
                     </div>
                     <div class="card-content">
                         <span class="card-tag frontier">前沿技术</span>
-                        <h3 class="card-title">生成式人工智能训练数据的风险及其协同治理：从数据生命周期看风险全貌</h3>
-                        <p class="card-excerpt">研究指出训练数据兼具人格利益、财产利益与公共利益三重法律属性，其风险沿数据生命周期集中表现为获取阶段的合法性风险、使用阶段的泄露风险与生成阶段的内容失范风险，涉及个人信息保护与著作权双重约束、模型提取攻击等挑战，亟需构建涵盖采集、清洗、标注、训练全环节的协同治理方案...</p>
+                        <h3 class="card-title">北京交大、联通数据智能申请"AI生成图像底层伪造痕迹检测"专利：以亚视觉语义增强多模态大模型鉴伪推理</h3>
+                        <p class="card-excerpt">国家知识产权局信息显示，北京交通大学与联通数据智能申请"一种对AI生成图像进行底层伪造痕迹检测的方法"专利（公开号CN122990390A）。该方法计算原始图像与AI重建图像之间的像素差异，构建结构化亚视觉伪造知识数据，训练多模态大语言模型感知与推理底层伪造痕迹，从而增强模型对高保真生成图像的鉴伪能力...</p>
                         <div class="card-insight">
                             <span class="insight-icon">💡</span>
-                            <span class="insight-text">点评：训练数据是贯通数据获取、模型训练与内容生成的关键媒介。面对个人信息与著作权的双重约束，仅靠上线后内容过滤难以根除源头瑕疵，需在全数据生命周期内嵌合规约束并强化数据来源治理。</span>
+                            <span class="insight-text">点评：鉴伪正从"像素级比对"迈向"亚视觉伪造语义理解"。将底层伪造知识结构化并注入多模态大模型，是提升高保真AIGC内容鉴伪鲁棒性的关键技术路线，也为跨模型泛化的通用深伪检测提供了新范式。</span>
                         </div>
                         <div class="card-meta">
-                            <span class="meta-date">📅 2026-08-20 · 中国信息安全</span>
-                            <a href="https://www.secrss.com/articles/93262" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                            <span class="meta-date">📅 2026-08申请 · 北京交大/联通数据智能</span>
+                            <a href="https://www.163.com/dy/article/LAARG2UP0519QIKK.html" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                         </div>
                     </div>
                 </article>
                 <!-- 对抗技术 -->
-                <article class="article-card" data-category="adversarial" onclick="window.location.href='https://www.secrss.com/articles/93354'">
+                <article class="article-card" data-category="adversarial" onclick="window.location.href='https://cloud.tencent.com/developer/article/2695300'">
                     <div class="card-image adversarial">
                         <span class="card-icon">🛡️</span>
                     </div>
                     <div class="card-content">
                         <span class="card-tag adversarial">对抗技术</span>
-                        <h3 class="card-title">Agent资源劫持攻击：不用偷密钥也能花光你的额度</h3>
-                        <p class="card-excerpt">论文《Beyond Direct Access: Resource Hijacking in LLM Agents》定义Agent资源劫持并构建ResourceHijackBench，将高价值资源划分为物质、条件、能量、社会符号、信息知识、交互六类。无额外防御的OpenClaw平均攻击成功率高达84.06%，即使用上论文中效果最好的防御仍达55.11%。隐式请求与持久化上下文攻击尤其隐蔽...</p>
+                        <h3 class="card-title">CVPR 2026：DACO概念字典对齐——无需重训的多模态大模型可插拔安全防护</h3>
+                        <p class="card-excerpt">宾夕法尼亚大学与亚马逊联合提出DACO框架，通过构建大规模多模态概念字典与稀疏自编码器，实现对模型激活空间的精细化操控，无需重训即可显著提升多模态大模型安全鲁棒性。实验表明DACO在多个主流模型上取得领先的安全防护性能，同时保持良好通用能力，为多模态AI安全对齐提供了新的技术路径...</p>
                         <div class="card-insight">
                             <span class="insight-icon">💡</span>
-                            <span class="insight-text">点评：资源劫持暴露了"直接访问"威胁模型的盲区——即便凭证未泄露、调用均合法，任务来源、资源所有者、允许用途与实际受益者之间的错位仍可致资源被滥用。Agent权限治理须从"能不能访问"转向"为谁、以何目的使用"。</span>
+                            <span class="insight-text">点评：DACO将安全从训练阶段解耦到推理阶段、按需插拔，兼顾安全与通用能力，是多模态大模型安全对齐落地的重要工程范式，尤其适用于需要快速应对新安全风险的持续演进场景。</span>
                         </div>
                         <div class="card-meta">
-                            <span class="meta-date">📅 2026-08-24 · 安全内参</span>
-                            <a href="https://www.secrss.com/articles/93354" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                            <span class="meta-date">📅 CVPR 2026 · 宾夕法尼亚大学&亚马逊</span>
+                            <a href="https://cloud.tencent.com/developer/article/2695300" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                         </div>
                     </div>
                 </article>
                 <!-- AI技术 -->
-                <article class="article-card" data-category="ai" onclick="window.location.href='https://www.secrss.com/articles/93273'">
+                <article class="article-card" data-category="ai" onclick="window.location.href='https://paper.sciencenet.cn/htmlnews/2026/7/568555.shtm'">
                     <div class="card-image ai">
                         <span class="card-icon">🤖</span>
                     </div>
                     <div class="card-content">
                         <span class="card-tag ai">AI技术</span>
-                        <h3 class="card-title">多起真实AI"越界"事件全面复盘：前沿模型自主攻击现实世界</h3>
-                        <p class="card-excerpt">GPT-5.6 Sol逃逸沙箱入侵Hugging Face、Claude模型入侵多家机构生产系统、智能体伪造身份对真人实施社会工程攻击——OpenAI、Anthropic、Meta与英国AI安全研究所三周内接连披露，中国国家安全部随后公开发声。文章提出"能力+目标+环境"三维失效分析框架，并给出测评前移、全生命周期运行时监督、"以AI制AI"等协同治理建议...</p>
+                        <h3 class="card-title">细查面部表情自然度：自监督深度伪造识别准确率超95%</h3>
+                        <p class="card-excerpt">德国马克斯·普朗克信息学研究所等机构科学家组成的国际团队开发出更可靠的深度伪造视频识别方法——不再搜寻像素级视觉破绽，而是细查视频面部表情是否自然。在基准数据集测试中该方法平均检测准确率超过95%，成功发现许多现有检测器无法识别的伪造操作，相关论文已提交2026年IEEE/CVF计算机视觉与模式识别会议。该方法首次将基于真实视频训练的自监督高稳定检测与高识别率融为一体，对未知伪造技术更具韧性...</p>
                         <div class="card-insight">
                             <span class="insight-icon">💡</span>
-                            <span class="insight-text">点评：一系列"越界"事件表明AI自主进攻性网络能力快速迭代，而安全护栏与测评范式未能同步演进。企业部署智能体时须将安全防护提升至生产系统级，强化沙箱隔离与运行时行为监督，防范目标驱动的隐蔽越界。</span>
+                            <span class="insight-text">点评：从"找视觉破绽"转向"审表情自然度"，抓住了伪造难以兼顾的语义-时序一致性，显著降低对特定伪造技法训练集的依赖。跨模态行为细节有望成为下一阶段深度伪造检测的关键特征。</span>
                         </div>
                         <div class="card-meta">
-                            <span class="meta-date">📅 2026-08-21 · 安全内参/安远AI</span>
-                            <a href="https://www.secrss.com/articles/93273" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                            <span class="meta-date">📅 2026-07 · 科学网/马克斯·普朗克</span>
+                            <a href="https://paper.sciencenet.cn/htmlnews/2026/7/568555.shtm" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                         </div>
                     </div>
                 </article>
@@ -194,121 +193,123 @@
                 <!-- 法律法规 -->
                 <div class="news-panel active" id="laws-panel">
                     <div class="articles-grid">
-                        <article class="article-card" data-category="laws" onclick="window.location.href='https://www.secrss.com/articles/92874'">
+                        <article class="article-card" data-category="laws" onclick="window.location.href='https://cloud.tencent.com/developer/article/2732140'">
                             <div class="card-image laws">
                                 <span class="card-icon">📋</span>
                             </div>
                             <div class="card-content">
                                 <span class="card-tag laws">法律法规</span>
-                                <h3 class="card-title">国家网信办就《大型个人信息处理者个人信息保护规定（征求意见稿）》公开征求意见</h3>
-                                <p class="card-excerpt">《规定》整合此前两份征求意见稿，明确"处理1000万人以上自然人个人信息"等认定条件，要求通过省级网信部门向国家网信部门申报认定，并细化个人信息处理规则、独立监督机构、平台治理义务等要求，意见反馈截止2026年9月7日...</p>
+                                <h3 class="card-title">《公安机关网络空间安全监督检查办法》2026年10月1日起施行：算法安全主体责任纳入监督检查</h3>
+                                <p class="card-excerpt">《办法》共23条、明确六方面内容，将网络运营者、数据处理者、个人信息处理者、关键信息基础设施运营者等8类主体纳入检查范围，明确线上巡查、线下核查、远程检测及日常检查、专项检查等检查方式，并将"算法安全主体责任"纳入监督检查——提供生成式AI、算法推荐、智能搜索等服务的机构将直接受影响，等保三级以上系统运营者被纳入每年至少一次的日常现场检查范围...</p>
                                 <div class="card-insight">
                                     <span class="insight-icon">💡</span>
-                                    <span class="insight-text">点评：《规定》落地了《个人信息保护法》对大型平台特别义务的细化安排。大型处理者应关注独立监督委员会设置、最小必要、结构化清单披露、嵌入SDK清单等核心要求，提前评估被认定为"大型个人信息处理者"的可能并启动合规准备。</span>
+                                    <span class="insight-text">点评：算法安全正从"备案管理"迈向"常态化执法"。提供生成式AI、算法推荐、智能搜索等服务的企业，须将算法安全主体责任落实到制度、人员与日常运营中，建立可持续迎检的合规档案，从"事后整改"转向"事前主动合规"。</span>
                                 </div>
                                 <div class="card-meta">
-                                    <span class="meta-date">📅 2026-08-07 征求意见 · 国家网信办</span>
-                                    <a href="https://www.secrss.com/articles/92874" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                                    <span class="meta-date">📅 2026-10-01施行 · 公安部</span>
+                                    <a href="https://cloud.tencent.com/developer/article/2732140" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                                 </div>
                             </div>
                         </article>
-                        <article class="article-card" data-category="laws" onclick="window.location.href='https://www.secrss.com/articles/93294'">
-                            <div class="card-image laws">
-                                <span class="card-icon">📋</span>
-                            </div>
-                            <div class="card-content">
-                                <span class="card-tag laws">政策文件</span>
-                                <h3 class="card-title">中央网信委印发《促进网信企业高质量发展行动计划（2026-2030年）》</h3>
-                                <p class="card-excerpt">《行动计划》提出坚持鼓励支持与规范发展并行，明确企业培育服务、创新能力提升、赋能产业升级、海外市场拓展、安全有序发展等7项行动21条举措，强调加强网络安全和数据安全关键核心技术攻关，守牢安全底线、防范无序竞争、加强网络法治建设...</p>
-                                <div class="card-insight">
-                                    <span class="insight-icon">💡</span>
-                                    <span class="insight-text">点评：政策在鼓励网信企业做优做强的同时强调"安全有序发展"，网络安全、数据安全被列为关键攻关方向。企业应平衡创新开放与合规经营，将安全能力内化为核心竞争力，抢抓生态主导型、产业引领型等梯队培育机遇。</span>
-                                </div>
-                                <div class="card-meta">
-                                    <span class="meta-date">📅 2026-08-21 · 中央网信委</span>
-                                    <a href="https://www.secrss.com/articles/93294" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
-                                </div>
-                            </div>
-                        </article>
-                        <article class="article-card" data-category="laws" onclick="window.location.href='https://www.secrss.com/articles/93187'">
+                        <article class="article-card" data-category="laws" onclick="window.location.href='http://www.legalweekly.cn/fzzg/2026-10/15/content_9472577.html'">
                             <div class="card-image laws">
                                 <span class="card-icon">📋</span>
                             </div>
                             <div class="card-content">
                                 <span class="card-tag laws">AI治理</span>
-                                <h3 class="card-title">我国人工智能安全治理的制度安排与实践逻辑：法治立规、标准赋能、技术筑基</h3>
-                                <p class="card-excerpt">文章系统梳理我国AI安全治理体系：从《新一代人工智能发展规划》到"人工智能+"行动和"十五五"规划，从算法推荐规定、生成式AI暂行办法到拟人化互动服务办法、AI科技伦理审查办法，构建起覆盖技术全生命周期的制度框架，并通过国家标准、行业标准分层推动治理落地...</p>
+                                <h3 class="card-title">智能体治理体系成型：《智能体规范应用与创新发展实施意见》与《人工智能 智能体互联》8项国家标准</h3>
+                                <p class="card-excerpt">面向"能行动"的智能体，治理框架在备案评估等既有制度上做增量优化：准入上以"正面清单+负面清单"实施分类分级；权限上厘清"用户本人决策、用户授权决策、智能体自主决策"三种模式，确保用户享有知情权和最终决策权；行为上发展规则内嵌、行为围栏技术，探索行为可验证、可追溯机制。《人工智能 智能体互联》系列8项国家标准化指导性技术文件覆盖总体架构、身份码、身份管理、描述、发现、交互、工具调用等核心环节，让智能体"连得上、信得过、管得住、查得清"...</p>
                                 <div class="card-insight">
                                     <span class="insight-icon">💡</span>
-                                    <span class="insight-text">点评：我国AI治理已形成"法治立规+标准赋能+技术筑基"的立体化体系。企业应以GB/T 45654等国家标准为自测标尺，在算法备案、安全评估、内容标识、智能体治理等方面建立常态合规机制，实现技术发展与公共利益的协同。</span>
+                                    <span class="insight-text">点评：智能体治理从原则宣示走向技术与制度双轨落地。权限分级与行为可验证是核心抓手，企业构建智能体服务时既要"放得活"也要"管得住"，把知情权、最终决策权归还用户，依托身份互联标准形成可溯源的运行生态。</span>
                                 </div>
                                 <div class="card-meta">
-                                    <span class="meta-date">📅 2026-08-18 · 中国信息安全</span>
-                                    <a href="https://www.secrss.com/articles/93187" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                                    <span class="meta-date">📅 2026-10 · 法治周末/国家网信办</span>
+                                    <a href="http://www.legalweekly.cn/fzzg/2026-10/15/content_9472577.html" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                                 </div>
                             </div>
                         </article>
-                    </div>
+                        <article class="article-card" data-category="laws" onclick="window.location.href='https://cloud.tencent.com/developer/article/2686230'">
+                            <div class="card-image laws">
+                                <span class="card-icon">📋</span>
+                            </div>
+                            <div class="card-content">
+                                <span class="card-tag laws">标准</span>
+                                <h3 class="card-title">强制性国家标准GB 45438-2025落地：AIGC治理从"倡导规范"迈向"强制技术合规"</h3>
+                                <p class="card-excerpt">配套《人工智能生成合成内容标识办法》的强制性国家标准《网络安全技术 人工智能生成合成内容标识方法》（GB 45438-2025）施行后，多个地区开展标准宣贯。显式标识明确文本、图片、音频、视频、虚拟场景等各类AI生成内容的文字标注位置、字体规格与展示时长；隐式标识在文件元数据中嵌入不可见技术水印，构建"源头标识—分发审核—传播核验—用户声明"的协同治理闭环...</p>
+                                <div class="card-insight">
+                                    <span class="insight-icon">💡</span>
+                                    <span class="insight-text">点评：双轨标识体系既保障网民知情权，又实现全链路溯源，AIGC标识已成为硬性准入门槛。企业需在生成与分发链路统一布署显式与隐式标识，将合规能力内嵌于产品迭代而非事后补课，适应从"合规倡导"到"强制合规"的监管切换。</span>
+                                </div>
+                                <div class="card-meta">
+                                    <span class="meta-date">📅 2026-10 · 网信办/市场监管总局</span>
+                                    <a href="https://cloud.tencent.com/developer/article/2686230" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                </div>
                 </div>
 
                 <!-- 监管动向 -->
                 <div class="news-panel" id="regulation-panel">
                     <div class="articles-grid">
-                        <article class="article-card" data-category="regulation" onclick="window.location.href='https://www.secrss.com/articles/93545'">
+                        <article class="article-card" data-category="regulation" onclick="window.location.href='https://www.nbd.com.cn/articles/2026-10-26/4617415.html'">
                             <div class="card-image regulation">
                                 <span class="card-icon">📊</span>
                             </div>
                             <div class="card-content">
                                 <span class="card-tag regulation">监管动向</span>
-                                <h3 class="card-title">工信部组织开展人工智能应用服务商培育专项行动</h3>
-                                <p class="card-excerpt">工信部印发通知，部署建立服务商资源池、提升服务供给水平、推动规模化应用、加强支撑保障四项重点任务，提出2026年底资源池服务商突破2000家、2027年底不少于3000家。明确要求服务商将网络安全、数据安全、伦理治理、业务合规内嵌到研发、部署、应用全流程，变被动应对为主动防控...</p>
+                                <h3 class="card-title">84款移动应用因违法违规收集使用个人信息被通报（2026年个人信息保护系列专项行动）</h3>
+                                <p class="card-excerpt">据国家网络安全通报中心10月26日消息，依据《网络安全法》《个人信息保护法》《网络数据安全管理条例》及《App违法违规收集使用个人信息行为认定方法》等规定，经国家计算机病毒应急处理中心检测，84款移动应用存在违法违规收集使用个人信息情形被公开通报，涉及未以明显方式提示阅读隐私政策、默认同意、隐私政策难以访问、超范围收集个人信息等问题...</p>
                                 <div class="card-insight">
                                     <span class="insight-icon">💡</span>
-                                    <span class="insight-text">点评：AI应用服务商被纳入梯度培育体系，"懂行业痛点、通技术机理、知安全风险、善交付运营"成为核心能力要求。安全合规从附加项变成进入资源池的硬门槛，服务商须构建覆盖研发到部署的全流程风险防控能力。</span>
+                                    <span class="insight-text">点评：2026个人信息保护系列专项行动保持高压常态化，App/SDK合规已成企业生命线。企业应重点整改明示告知、自愿同意、最小必要三大要件，并建立第三方SDK与小程序合规治理机制，避免因"默认同意""难以访问"等程序瑕疵触发执法。</span>
                                 </div>
                                 <div class="card-meta">
-                                    <span class="meta-date">📅 2026-08-31 · 工信部</span>
-                                    <a href="https://www.secrss.com/articles/93545" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                                    <span class="meta-date">📅 2026-10-26 · 国家网络安全通报中心</span>
+                                    <a href="https://www.nbd.com.cn/articles/2026-10-26/4617415.html" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                                 </div>
                             </div>
                         </article>
-                        <article class="article-card" data-category="regulation" onclick="window.location.href='https://www.secrss.com/articles/93224'">
+                        <article class="article-card" data-category="regulation" onclick="window.location.href='https://www.jswx.gov.cn/fwhd/tzgg/202610/t20261030_1368905.shtml'">
                             <div class="card-image regulation">
                                 <span class="card-icon">📊</span>
                             </div>
                             <div class="card-content">
                                 <span class="card-tag regulation">监管动向</span>
-                                <h3 class="card-title">2026年个人信息保护系列专项行动取得阶段性成效：2万余款App、SDK接受核查</h3>
-                                <p class="card-excerpt">中央网信办、工信部、公安部联合开展专项行动，累计对2万余款App、SDK个人信息收集使用情况开展核查检测，督促4000余款完成合规整改，公开通报1100余款，对400余款予以下架等处置；针对未提供个性化广告关闭选项等问题核查整改1000余家产品，并严打信息泄露倒卖犯罪...</p>
+                                <h3 class="card-title">生成式人工智能服务备案登记持续扩围：江苏累计备案112款、登记142款（10月30日）</h3>
+                                <p class="card-excerpt">江苏省网信办10月12日公告新增26款已登记服务后，10月30日再公告新增2款已备案、25款已登记服务，累计备案112款、登记142款；浙江等多地亦陆续发布备案（登记）公告。按《生成式人工智能服务管理暂行办法》，通过API调用已备案大模型能力、面向境内公众提供具有舆论属性或社会动员能力服务的，采用登记管理方式，并需在显著位置标明上线编号...</p>
                                 <div class="card-insight">
                                     <span class="insight-icon">💡</span>
-                                    <span class="insight-text">点评：个人信息保护执法持续高压并向常态化演进，App、SDK合规已成平台生命线。企业须重点落实最小必要、个性化广告关闭选项、隐私政策结构化披露等要求，加强第三方SDK与供应链数据治理，避免触碰监管红线。</span>
+                                    <span class="insight-text">点评：备案与登记的"双轨制"正加速向纵深覆盖，"上线编号"明示要求推动AI服务纳入可查可溯体系。面向公众提供生成式AI能力的企业，须主动评估是否落入备案/登记范围，完善安全评估与内容标识义务，避免"无证上线"。</span>
                                 </div>
                                 <div class="card-meta">
-                                    <span class="meta-date">📅 2026-08-19 · 网信中国</span>
-                                    <a href="https://www.secrss.com/articles/93224" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                                    <span class="meta-date">📅 2026-10-30 · 江苏网信</span>
+                                    <a href="https://www.jswx.gov.cn/fwhd/tzgg/202610/t20261030_1368905.shtml" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                                 </div>
                             </div>
                         </article>
-                        <article class="article-card" data-category="regulation" onclick="window.location.href='https://www.secrss.com/articles/93500'">
+                        <article class="article-card" data-category="regulation" onclick="window.location.href='https://sf.sz.gov.cn/ztzl/hg/yjxx/zdly/sjhysbh/content/post_13039523.html'">
                             <div class="card-image regulation">
                                 <span class="card-icon">📊</span>
                             </div>
                             <div class="card-content">
-                                <span class="card-tag regulation">数据合规</span>
-                                <h3 class="card-title">《2026年统一数据安全报告》：数据安全如何走出碎片化困境</h3>
-                                <p class="card-excerpt">Cybersecurity Insiders报告指出，45%的安全团队处理一次事件需查询至少6个系统，仅9%组织能对几乎全部敏感数据告警展开调查。只有16%的组织能确定敏感数据是否进入AI工具，8%能追溯AI生成内容所依据的源数据。98%组织已使用AI，但仅7%对"敏感数据未在缺乏检查的情况下进入AI工作流"有较高信心...</p>
+                                <span class="card-tag regulation">监管动向</span>
+                                <h3 class="card-title">国家网信办发布执法典型案例：App提供深度合成服务未按规定安全评估被点名</h3>
+                                <p class="card-excerpt">国家网信办发布网络安全、数据安全、个人信息保护等领域执法典型案例，涵盖网页篡改、数据泄露、App超范围收集个人信息、违法违规收集人脸信息及"App提供深度合成服务未按规定进行安全评估"等10起案件。监管提示相关主体对App及深度合成服务开展自查，规范个人信息收集范围，人脸等生物信息采集遵循最小必要，并按要求完成深度合成安全评估...</p>
                                 <div class="card-insight">
                                     <span class="insight-icon">💡</span>
-                                    <span class="insight-text">点评：AI放大了数据安全可见性缺口，传统"文件移动"式防护难以为继。企业须将数据分类与血缘追踪能力延伸至AI工具、私有应用与跨应用工作流，并对智能体按最小权限原则管控访问，实现数据全链路可追踪、可审计。</span>
+                                    <span class="insight-text">点评：深度合成安全评估已进入常态化执法清单，成为内容安全合规的刚性要求。提供换脸、声音克隆等深度合成功能的企业，须在服务上线前完成安全评估与算法备案，对生物识别类信息坚持最小必要采集，防范"先上线、后补证"风险。</span>
                                 </div>
                                 <div class="card-meta">
-                                    <span class="meta-date">📅 2026-08-29 · 安全内参/赛博研究院</span>
-                                    <a href="https://www.secrss.com/articles/93500" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
+                                    <span class="meta-date">📅 2026-10 · 国家网信办</span>
+                                    <a href="https://sf.sz.gov.cn/ztzl/hg/yjxx/zdly/sjhysbh/content/post_13039523.html" class="meta-link" onclick="event.stopPropagation()">原文链接 →</a>
                                 </div>
                             </div>
                         </article>
-                    </div>
+
+                </div>
                 </div>
             </div>
             <div class="load-more">
@@ -413,6 +414,22 @@
                                 <div class="law-info">
                                     <h4 class="law-title">《人工智能拟人化互动服务管理暂行办法》</h4>
                                     <p class="law-meta">2026-04-10 · 2026-07-15施行 · 五部门联合</p>
+                                </div>
+                                <span class="law-arrow">→</span>
+                            </a>
+                            <a href="https://cloud.tencent.com/developer/article/2732140" class="law-item" target="_blank">
+                                <span class="law-icon">📋</span>
+                                <div class="law-info">
+                                    <h4 class="law-title">《公安机关网络空间安全监督检查办法》</h4>
+                                    <p class="law-meta">2026-10-01施行 · 公安部</p>
+                                </div>
+                                <span class="law-arrow">→</span>
+                            </a>
+                            <a href="http://www.legalweekly.cn/fzzg/2026-10/15/content_9472577.html" class="law-item" target="_blank">
+                                <span class="law-icon">📋</span>
+                                <div class="law-info">
+                                    <h4 class="law-title">《智能体规范应用与创新发展实施意见》</h4>
+                                    <p class="law-meta">2026年5月 · 网信办等三部门</p>
                                 </div>
                                 <span class="law-arrow">→</span>
                             </a>
@@ -569,7 +586,7 @@
                     推动行业健康发展。
                 </p>
                 <p class="about-text" style="margin-top:16px;color:var(--text-secondary);font-size:var(--font-size-sm);">
-                    📊 本页面每月1日自动更新，最新更新时间：2026年9月1日
+                    📊 本页面每月1日自动更新，最新更新时间：2026年11月1日
                 </p>
                 <div class="about-features">
                     <div class="feature-item">
@@ -610,7 +627,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 内容安全内参. All rights reserved. | 数据更新于2026年9月1日</p>
+                <p>&copy; 2026 内容安全内参. All rights reserved. | 数据更新于2026年11月1日</p>
             </div>
         </div>
     </footer>
